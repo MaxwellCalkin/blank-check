@@ -9,12 +9,12 @@ The agenda says that the objective `L + λR` is invariant under
 `Identifiable` in `MAIS_O47.lean` notes that nothing there proves it. This file
 proves it for the action `act` exactly as defined there:
 
-* `gram_act`: the Gram matrix of `Q W P⁻¹` is the Gram matrix of `W` with rows
+* `gram_act_submatrix`: the Gram matrix of `Q W P⁻¹` is the Gram matrix of `W` with rows
   and columns permuted by `σ`;
 * `network_act`: the network of the moved parameters is the network of the old
   ones, read on the permuted input and permuted back;
 * `integral_comp_perm`: the data law is unchanged by permuting coordinates;
-* `taskLoss_act`, `interference_act`, `objective_act`: the three quantities are
+* `taskLoss_act`, `interference_act_eq`, `objective_act`: the three quantities are
   unchanged, for every `S`, `λ`, `Q` and `σ`;
 * `act_mem_argminSet`, `inOrbit_subset_argminSet`: so every point in the orbit
   of a minimiser is a minimiser. This is one inclusion of the orbit claim in
@@ -52,7 +52,7 @@ theorem act_snd {n m : ℕ} (Q : Matrix.orthogonalGroup (Fin n) ℝ)
   simp only [act, Equiv.Perm.permMatrix, PEquiv.toMatrix_toPEquiv_mulVec]
 
 /-- The Gram matrix of the moved weights. -/
-theorem gram_act {n m : ℕ} (Q : Matrix.orthogonalGroup (Fin n) ℝ)
+theorem gram_act_submatrix {n m : ℕ} (Q : Matrix.orthogonalGroup (Fin n) ℝ)
     (σ : Equiv.Perm (Fin m)) (p : Params n m) :
     (act Q σ p).1ᵀ * (act Q σ p).1 = (p.1ᵀ * p.1).submatrix σ σ := by
   have hQ : (Q : Matrix (Fin n) (Fin n) ℝ)ᵀ * Q = 1 :=
@@ -66,7 +66,7 @@ theorem gram_act {n m : ℕ} (Q : Matrix.orthogonalGroup (Fin n) ℝ)
 theorem network_act {n m : ℕ} (Q : Matrix.orthogonalGroup (Fin n) ℝ)
     (σ : Equiv.Perm (Fin m)) (p : Params n m) (x : Fin m → ℝ) (i : Fin m) :
     network (act Q σ p) x i = network p (x ∘ σ.symm) (σ i) := by
-  simp only [network, gram_act, act_snd, Matrix.submatrix_mulVec_equiv]
+  simp only [network, gram_act_submatrix, act_snd, Matrix.submatrix_mulVec_equiv]
   rfl
 
 /-- The data law is unchanged by permuting coordinates. -/
@@ -102,7 +102,7 @@ theorem taskLoss_act {n m : ℕ} (S : ℝ) (Q : Matrix.orthogonalGroup (Fin n) �
     _ = ∫ x, g x ∂(dataLaw m S) := integral_comp_perm m S σ.symm g
 
 /-- The penalty is unchanged by the group. -/
-theorem interference_act {n m : ℕ} (Q : Matrix.orthogonalGroup (Fin n) ℝ)
+theorem interference_act_eq {n m : ℕ} (Q : Matrix.orthogonalGroup (Fin n) ℝ)
     (σ : Equiv.Perm (Fin m)) (p : Params n m) :
     interference (act Q σ p).1 = interference p.1 := by
   have hdot : ∀ (W : Matrix (Fin n) (Fin m) ℝ) (i j : Fin m),
@@ -110,7 +110,7 @@ theorem interference_act {n m : ℕ} (Q : Matrix.orthogonalGroup (Fin n) ℝ)
     intro W i j
     simp [Matrix.mul_apply, dotProduct]
   unfold interference
-  simp only [hdot, gram_act, Matrix.submatrix_apply]
+  simp only [hdot, gram_act_submatrix, Matrix.submatrix_apply]
   rw [← Equiv.sum_comp σ (fun i => ∑ j, if i = j then 0 else ((p.1ᵀ * p.1) i j) ^ 2)]
   refine Finset.sum_congr rfl fun i _ => ?_
   rw [← Equiv.sum_comp σ (fun j => if σ i = j then 0 else ((p.1ᵀ * p.1) (σ i) j) ^ 2)]
@@ -121,7 +121,7 @@ theorem interference_act {n m : ℕ} (Q : Matrix.orthogonalGroup (Fin n) ℝ)
 theorem objective_act {n m : ℕ} (S lam : ℝ) (Q : Matrix.orthogonalGroup (Fin n) ℝ)
     (σ : Equiv.Perm (Fin m)) (p : Params n m) :
     objective S lam (act Q σ p) = objective S lam p := by
-  simp only [objective, taskLoss_act, interference_act]
+  simp only [objective, taskLoss_act, interference_act_eq]
 
 /-- Moving a minimiser by the group gives a minimiser. -/
 theorem act_mem_argminSet {n m : ℕ} {S lam : ℝ} (Q : Matrix.orthogonalGroup (Fin n) ℝ)

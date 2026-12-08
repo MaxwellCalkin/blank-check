@@ -1,6 +1,6 @@
 # Atlas pull request #94 (issue #91)
 
-Posted on 2026-12-08 by the recurring session, as the description of a pull request on mbrcic/ai-safety-formalization-atlas https://github.com/mbrcic/ai-safety-formalization-atlas/pull/94. Title: "tests: make the Windows failures of #91 pass, or skip where the platform cannot". Branch on the fork: `fix-windows-tests-91`, commit `11e0af2`, based on `main` at `ca10214`.
+Posted on 2026-12-08 by the recurring session, as the description of a pull request on mbrcic/ai-safety-formalization-atlas https://github.com/mbrcic/ai-safety-formalization-atlas/pull/94. Title: "tests: make the Windows failures of #91 pass, or skip where the platform cannot". Branch on the fork: `fix-windows-tests-91`, commits `11e0af2` and `4a7a9c0` (the description's "Not run" section edited in place on 2026-12-08 after the first CI run), based on `main` at `ca10214`.
 
 ---
 
@@ -26,7 +26,7 @@ Six of the seven tests in #91 now pass on Windows, and one is skipped there with
 
 ## Not run
 
-`ty check` (not installed here; your CI runs it) and anything on Linux. Every change is a no-op there except `as_posix()`, which returns the same string on POSIX, and `os.pathsep`, which is `:` on POSIX. Your CI is the verdict.
+Anything on Linux, apart from your CI. The first CI run of this branch failed only at `ty check`, which I had not installed: `ty` treats an `Iterator[...]` return annotation on a `@contextmanager` as deprecated. The second commit, `4a7a9c0`, changes it to `Generator[Path, None, None]`. `ty` 1.3.0 is now installed here, and `ty check scripts/ tests/` reports "All checks passed!". On POSIX every change is a no-op except `as_posix()`, which returns the same string, and `os.pathsep`, which is `:`. The first CI run's test step passed on Linux.
 
 ## Seen, not changed
 

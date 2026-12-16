@@ -1,6 +1,6 @@
 # Public copy: what the last export found
 
-Written by `ops/export-public.mjs` from commit `886174a`. The copy is in `public-copy/`, which git ignores. This script publishes nothing.
+Written by `ops/export-public.mjs` from commit `1e6e15a`. The copy is in `public-copy/`, which git ignores. This script publishes nothing.
 
 - Files: 4969, 232 MB. No history.
 - Left out: `ops/export-redactions.json`.

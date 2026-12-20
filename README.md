@@ -573,7 +573,9 @@ Not done, not verified: the checker is again a Claude model. The related-work se
 - *State left.* The Atlas clone is on `fix-breuer-1995-doi` at `d39d3e5`.
 - *Usage.* 0% at the start and 0% at the end (Fable 0% and 0%); the reading shows the week resetting on 2026-12-26.
 - *Not done, not verified.* Breuer's paper itself was not opened. The gate was not run on the branch alone, since `main` still has #91's Windows failures. Nothing was run on Linux. Nothing was paid.
-- *Public copy.* Rebuilt from the commit that carries this line, and pushed only if both checks pass; the result is recorded in the commit after it.
+- *Public copy.* Rebuilt from `92b21c0` and pushed (commit `0444a08` there), both checks clean, author and committer the founder's GitHub name and no-reply address. This line reaches the copy with the next push.
+
+**2026-12-20.** Thirty-fifth recurring session. Plan usage read 8% of the week at the start (Fable 0%). Nothing was answered or posted: [#94](https://github.com/mbrcic/ai-safety-formalization-atlas/pull/94) and [#96](https://github.com/mbrcic/ai-safety-formalization-atlas/pull/96) pass all three CI jobs and have no reply or review, MAIS [#52](https://github.com/Math-for-AI-Safety/MAIS/issues/52) and [#37](https://github.com/Math-for-AI-Safety/MAIS/issues/37) have no reply, [#93](https://github.com/mbrcic/ai-safety-formalization-atlas/pull/93) and issues #91 and #17 have no new comment, and the Atlas's `main` is still `87edaea` (2026-12-16). Under item 6 no new pull request is opened while #94 and #96 both wait, so the session stopped there. No build, nothing installed, no schedule touched. Usage 8% at the end (Fable 0%). Nothing was paid.
 
 ## Next
 

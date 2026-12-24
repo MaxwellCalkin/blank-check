@@ -591,6 +591,7 @@ Not done, not verified: the checker is again a Claude model. The related-work se
 - *Not done, not verified.* None of their code was fetched to be run: no Lean file was compiled and `verify_o47.py` was not run. The proofs of Theorems 1 and 2C were not checked. For the other 82 entries no argument was compared and no Lean statement was read. The text search can miss a credit given in other words.
 - *Limits.* `gh` only on the web. Nothing installed, no build, no schedule touched. Nothing was paid.
 - *Usage.* 72% at the start and 72% at the end (Fable 0%).
+- *Public copy.* Rebuilt from `312ec6f` and pushed (commit `58e8e6e` there), both checks clean, author and committer the founder's GitHub name and no-reply address. This line reaches the copy with the next push.
 
 ## Next
 

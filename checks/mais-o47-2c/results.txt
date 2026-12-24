@@ -1,0 +1,214 @@
+# output of run_all.sh, 2026-12-24 (parts 37 and 39 rerun after a time limit cut them off)
+rho vs quadrature, max difference 3.7589348345079543e-07
+284 points: chamber value vs rho 3.641564046835688e-16 ; derivatives vs finite differences 2.760903061727049e-09
+B1: centre [ 0.51610786 -0.91577705  0.42522981  0.19780537] radius 0.0005 min eig>0.006916 dist<= 3.27e-06 value [0.1082481627,0.1082481670] R in [0.4454,0.4481]
+B2: centre [ 0.7550383  -0.7550383   0.33373594  0.33373594] radius 0.0001 min eig>0.002177 dist<= 1.08e-05 value [0.1082481628,0.1082481670] R in [0.6496,0.6503]
+B3: centre [ 0.47623811 -0.93283103  0.42994367  0.17734423] radius 0.001 min eig>0.01764 dist<= 1.26e-06 value [0.1086657962,0.1086658005] R in [0.3922,0.3972]
+v(S) > 0.1107163515892533  targets [0.1082481670062284, 0.10866580049394381]
+S = 0.29359630  J(B2)-J(B1) in [ 1.3928817e-10 , 1.3928817e-10 ]
+S = 0.29359631  J(B2)-J(B1) in [ -5.0820072e-11 , -5.0820072e-11 ]
+sign change certified, so a tie S* exists in I_S
+== part 0
+stage 1 excluded 1868 cells; to stage 2: 366
+stage 2 lambda=0: queue empty, processed 172180, {'sym': 0, 'row': 152066, 'grad': 7102, 'value': 122, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 24s
+stage 2 lambda=1/1000: queue empty, processed 171498, {'sym': 0, 'row': 151979, 'grad': 6752, 'value': 218, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 29s
+PART 0/40 PASS
+== part 1
+stage 1 excluded 1026 cells; to stage 2: 512
+stage 2 lambda=0: queue empty, processed 259328, {'sym': 0, 'row': 219075, 'grad': 12586, 'value': 403, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 24s
+stage 2 lambda=1/1000: queue empty, processed 259160, {'sym': 0, 'row': 219338, 'grad': 12175, 'value': 467, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 31s
+PART 1/40 PASS
+== part 2
+stage 1 excluded 1001 cells; to stage 2: 512
+stage 2 lambda=0: queue empty, processed 246744, {'sym': 0, 'row': 212899, 'grad': 12460, 'value': 413, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 24s
+stage 2 lambda=1/1000: queue empty, processed 246844, {'sym': 0, 'row': 213028, 'grad': 12312, 'value': 482, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 31s
+PART 2/40 PASS
+== part 3
+stage 1 excluded 1105 cells; to stage 2: 512
+stage 2 lambda=0: queue empty, processed 233508, {'sym': 0, 'row': 209164, 'grad': 9629, 'value': 361, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 23s
+stage 2 lambda=1/1000: queue empty, processed 234088, {'sym': 0, 'row': 209267, 'grad': 9783, 'value': 394, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 30s
+PART 3/40 PASS
+== part 4
+stage 1 excluded 1036 cells; to stage 2: 677
+stage 2 lambda=0: queue empty, processed 298398, {'sym': 0, 'row': 272837, 'grad': 11199, 'value': 563, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 25s
+stage 2 lambda=1/1000: queue empty, processed 298470, {'sym': 0, 'row': 272886, 'grad': 11205, 'value': 544, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 33s
+PART 4/40 PASS
+== part 5
+stage 1 excluded 1518 cells; to stage 2: 506
+stage 2 lambda=0: queue empty, processed 236676, {'sym': 0, 'row': 209881, 'grad': 9627, 'value': 30, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 25s
+stage 2 lambda=1/1000: queue empty, processed 236242, {'sym': 0, 'row': 209815, 'grad': 9490, 'value': 16, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 32s
+PART 5/40 PASS
+== part 6
+stage 1 excluded 982 cells; to stage 2: 512
+stage 2 lambda=0: queue empty, processed 239840, {'sym': 0, 'row': 211027, 'grad': 11062, 'value': 231, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 21s
+stage 2 lambda=1/1000: queue empty, processed 239218, {'sym': 0, 'row': 210939, 'grad': 10906, 'value': 164, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 28s
+PART 6/40 PASS
+== part 7
+stage 1 excluded 768 cells; to stage 2: 512
+stage 2 lambda=0: queue empty, processed 234106, {'sym': 0, 'row': 206893, 'grad': 12234, 'value': 326, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 21s
+stage 2 lambda=1/1000: queue empty, processed 232570, {'sym': 0, 'row': 206900, 'grad': 11516, 'value': 269, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 30s
+PART 7/40 PASS
+== part 8
+stage 1 excluded 967 cells; to stage 2: 512
+stage 2 lambda=0: queue empty, processed 229860, {'sym': 0, 'row': 205693, 'grad': 11432, 'value': 205, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 23s
+stage 2 lambda=1/1000: queue empty, processed 230684, {'sym': 0, 'row': 205709, 'grad': 11621, 'value': 395, 'inside': 17}, ended in {'B1': 0, 'B2': 0, 'B3': 17}, 35s
+PART 8/40 PASS
+== part 9
+stage 1 excluded 1118 cells; to stage 2: 659
+stage 2 lambda=0: queue empty, processed 309914, {'sym': 0, 'row': 273408, 'grad': 13064, 'value': 285, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 27s
+stage 2 lambda=1/1000: queue empty, processed 312272, {'sym': 0, 'row': 274234, 'grad': 13328, 'value': 374, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 36s
+PART 9/40 PASS
+== part 10
+stage 1 excluded 1062 cells; to stage 2: 955
+stage 2 lambda=0: queue empty, processed 432552, {'sym': 0, 'row': 389232, 'grad': 17269, 'value': 775, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 33s
+stage 2 lambda=1/1000: queue empty, processed 433484, {'sym': 0, 'row': 389589, 'grad': 17296, 'value': 857, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 46s
+PART 10/40 PASS
+== part 11
+stage 1 excluded 1541 cells; to stage 2: 682
+stage 2 lambda=0: queue empty, processed 299110, {'sym': 0, 'row': 272779, 'grad': 12714, 'value': 462, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 30s
+stage 2 lambda=1/1000: queue empty, processed 298166, {'sym': 0, 'row': 272799, 'grad': 12188, 'value': 496, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 38s
+PART 11/40 PASS
+== part 12
+stage 1 excluded 1871 cells; to stage 2: 550
+stage 2 lambda=0: queue empty, processed 253056, {'sym': 0, 'row': 224770, 'grad': 11486, 'value': 272, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 31s
+stage 2 lambda=1/1000: queue empty, processed 252224, {'sym': 0, 'row': 224946, 'grad': 10848, 'value': 318, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 39s
+PART 12/40 PASS
+== part 13
+stage 1 excluded 1100 cells; to stage 2: 576
+stage 2 lambda=0: queue empty, processed 292068, {'sym': 0, 'row': 246088, 'grad': 14703, 'value': 443, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 27s
+stage 2 lambda=1/1000: queue empty, processed 291678, {'sym': 0, 'row': 246557, 'grad': 14000, 'value': 482, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 36s
+PART 13/40 PASS
+== part 14
+stage 1 excluded 1485 cells; to stage 2: 512
+stage 2 lambda=0: queue empty, processed 245192, {'sym': 0, 'row': 212898, 'grad': 11765, 'value': 333, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 28s
+stage 2 lambda=1/1000: queue empty, processed 245982, {'sym': 0, 'row': 213077, 'grad': 11939, 'value': 375, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 36s
+PART 14/40 PASS
+== part 15
+stage 1 excluded 1330 cells; to stage 2: 554
+stage 2 lambda=0: queue empty, processed 252746, {'sym': 0, 'row': 226834, 'grad': 10088, 'value': 251, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 27s
+stage 2 lambda=1/1000: queue empty, processed 253386, {'sym': 0, 'row': 227007, 'grad': 10189, 'value': 297, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 34s
+PART 15/40 PASS
+== part 16
+stage 1 excluded 1461 cells; to stage 2: 547
+stage 2 lambda=0: queue empty, processed 242572, {'sym': 0, 'row': 221125, 'grad': 9015, 'value': 546, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 27s
+stage 2 lambda=1/1000: queue empty, processed 242396, {'sym': 0, 'row': 221028, 'grad': 9023, 'value': 547, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 34s
+PART 16/40 PASS
+== part 17
+stage 1 excluded 1299 cells; to stage 2: 475
+stage 2 lambda=0: queue empty, processed 233408, {'sym': 0, 'row': 201178, 'grad': 10163, 'value': 363, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 25s
+stage 2 lambda=1/1000: queue empty, processed 233042, {'sym': 0, 'row': 201165, 'grad': 9999, 'value': 357, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 32s
+PART 17/40 PASS
+== part 18
+stage 1 excluded 1036 cells; to stage 2: 512
+stage 2 lambda=0: queue empty, processed 242612, {'sym': 0, 'row': 212099, 'grad': 11304, 'value': 303, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 24s
+stage 2 lambda=1/1000: queue empty, processed 241346, {'sym': 0, 'row': 212086, 'grad': 10678, 'value': 309, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 32s
+PART 18/40 PASS
+== part 19
+stage 1 excluded 752 cells; to stage 2: 512
+stage 2 lambda=0: queue empty, processed 233608, {'sym': 0, 'row': 207217, 'grad': 11583, 'value': 404, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 21s
+stage 2 lambda=1/1000: queue empty, processed 233118, {'sym': 0, 'row': 207239, 'grad': 11303, 'value': 417, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 30s
+PART 19/40 PASS
+== part 20
+stage 1 excluded 1015 cells; to stage 2: 512
+stage 2 lambda=0: queue empty, processed 227256, {'sym': 0, 'row': 205679, 'grad': 10131, 'value': 218, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 22s
+stage 2 lambda=1/1000: queue empty, processed 227252, {'sym': 0, 'row': 205723, 'grad': 9982, 'value': 321, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 30s
+PART 20/40 PASS
+== part 21
+stage 1 excluded 1174 cells; to stage 2: 648
+stage 2 lambda=0: queue empty, processed 278094, {'sym': 0, 'row': 257720, 'grad': 10892, 'value': 35, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 26s
+stage 2 lambda=1/1000: queue empty, processed 278028, {'sym': 0, 'row': 257746, 'grad': 10805, 'value': 63, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 33s
+PART 21/40 PASS
+== part 22
+stage 1 excluded 1185 cells; to stage 2: 731
+stage 2 lambda=0: queue empty, processed 322436, {'sym': 0, 'row': 294225, 'grad': 12747, 'value': 446, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 28s
+stage 2 lambda=1/1000: queue empty, processed 321946, {'sym': 0, 'row': 294097, 'grad': 12635, 'value': 441, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 36s
+PART 22/40 PASS
+== part 23
+stage 1 excluded 1178 cells; to stage 2: 522
+stage 2 lambda=0: queue empty, processed 234414, {'sym': 0, 'row': 210854, 'grad': 10452, 'value': 301, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 24s
+stage 2 lambda=1/1000: queue empty, processed 233738, {'sym': 0, 'row': 210843, 'grad': 10112, 'value': 314, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 30s
+PART 23/40 PASS
+== part 24
+stage 1 excluded 1723 cells; to stage 2: 549
+stage 2 lambda=0: queue empty, processed 255198, {'sym': 0, 'row': 224273, 'grad': 12835, 'value': 291, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 33s
+stage 2 lambda=1/1000: queue empty, processed 252312, {'sym': 0, 'row': 224498, 'grad': 11163, 'value': 295, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 41s
+PART 24/40 PASS
+== part 25
+stage 1 excluded 1304 cells; to stage 2: 753
+stage 2 lambda=0: queue empty, processed 424674, {'sym': 39, 'row': 318120, 'grad': 43478, 'value': 1209, 'inside': 91}, ended in {'B1': 0, 'B2': 91, 'B3': 0}, 44s
+stage 2 lambda=1/1000: queue empty, processed 373754, {'sym': 0, 'row': 318935, 'grad': 17911, 'value': 631, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 57s
+PART 25/40 PASS
+== part 26
+stage 1 excluded 1421 cells; to stage 2: 567
+stage 2 lambda=0: queue empty, processed 268578, {'sym': 0, 'row': 235075, 'grad': 12269, 'value': 345, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 28s
+stage 2 lambda=1/1000: queue empty, processed 269418, {'sym': 0, 'row': 235396, 'grad': 12305, 'value': 408, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 36s
+PART 26/40 PASS
+== part 27
+stage 1 excluded 1817 cells; to stage 2: 635
+stage 2 lambda=0: queue empty, processed 290998, {'sym': 0, 'row': 261192, 'grad': 11084, 'value': 223, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 31s
+stage 2 lambda=1/1000: queue empty, processed 291632, {'sym': 0, 'row': 261370, 'grad': 11179, 'value': 267, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 39s
+PART 27/40 PASS
+== part 28
+stage 1 excluded 1674 cells; to stage 2: 305
+stage 2 lambda=0: queue empty, processed 139424, {'sym': 0, 'row': 125376, 'grad': 5051, 'value': 285, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 23s
+stage 2 lambda=1/1000: queue empty, processed 139232, {'sym': 0, 'row': 125286, 'grad': 5037, 'value': 293, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 27s
+PART 28/40 PASS
+== part 29
+stage 1 excluded 1152 cells; to stage 2: 512
+stage 2 lambda=0: queue empty, processed 255988, {'sym': 0, 'row': 218369, 'grad': 11588, 'value': 437, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 21s
+stage 2 lambda=1/1000: queue empty, processed 255718, {'sym': 0, 'row': 218467, 'grad': 11315, 'value': 477, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 28s
+PART 29/40 PASS
+== part 30
+stage 1 excluded 968 cells; to stage 2: 512
+stage 2 lambda=0: queue empty, processed 245042, {'sym': 0, 'row': 212483, 'grad': 11976, 'value': 462, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 19s
+stage 2 lambda=1/1000: queue empty, processed 244130, {'sym': 0, 'row': 212558, 'grad': 11467, 'value': 440, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 26s
+PART 30/40 PASS
+== part 31
+stage 1 excluded 977 cells; to stage 2: 512
+stage 2 lambda=0: queue empty, processed 233568, {'sym': 0, 'row': 208320, 'grad': 10520, 'value': 344, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 18s
+stage 2 lambda=1/1000: queue empty, processed 233162, {'sym': 0, 'row': 208376, 'grad': 10205, 'value': 400, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 26s
+PART 31/40 PASS
+== part 32
+stage 1 excluded 993 cells; to stage 2: 551
+stage 2 lambda=0: queue empty, processed 242736, {'sym': 0, 'row': 221485, 'grad': 9834, 'value': 249, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 18s
+stage 2 lambda=1/1000: queue empty, processed 242846, {'sym': 0, 'row': 221530, 'grad': 9842, 'value': 251, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 25s
+PART 32/40 PASS
+== part 33
+stage 1 excluded 1191 cells; to stage 2: 710
+stage 2 lambda=0: queue empty, processed 312552, {'sym': 0, 'row': 286121, 'grad': 11966, 'value': 189, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 23s
+stage 2 lambda=1/1000: queue empty, processed 312100, {'sym': 0, 'row': 286043, 'grad': 11827, 'value': 180, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 30s
+PART 33/40 PASS
+== part 34
+stage 1 excluded 1214 cells; to stage 2: 538
+stage 2 lambda=0: queue empty, processed 246804, {'sym': 0, 'row': 219857, 'grad': 10748, 'value': 397, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 19s
+stage 2 lambda=1/1000: queue empty, processed 246124, {'sym': 0, 'row': 219756, 'grad': 10486, 'value': 420, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 24s
+PART 34/40 PASS
+== part 35
+stage 1 excluded 896 cells; to stage 2: 512
+stage 2 lambda=0: queue empty, processed 231182, {'sym': 0, 'row': 207001, 'grad': 10708, 'value': 282, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 18s
+stage 2 lambda=1/1000: queue empty, processed 230314, {'sym': 0, 'row': 207003, 'grad': 10196, 'value': 358, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 24s
+PART 35/40 PASS
+== part 36
+stage 1 excluded 1277 cells; to stage 2: 515
+stage 2 lambda=0: queue empty, processed 239976, {'sym': 0, 'row': 207446, 'grad': 14939, 'value': 563, 'inside': 40}, ended in {'B1': 40, 'B2': 0, 'B3': 0}, 24s
+stage 2 lambda=1/1000: queue empty, processed 231914, {'sym': 0, 'row': 207472, 'grad': 11054, 'value': 431, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 30s
+PART 36/40 PASS
+== part 37
+stage 1 excluded 1360 cells; to stage 2: 756
+stage 2 lambda=0: queue empty, processed 374246, {'sym': 0, 'row': 320597, 'grad': 17237, 'value': 489, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 18s
+stage 2 lambda=1/1000: queue empty, processed 376760, {'sym': 0, 'row': 321918, 'grad': 17060, 'value': 602, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 26s
+PART 37/40 PASS
+== part 38
+stage 1 excluded 1273 cells; to stage 2: 809
+stage 2 lambda=0: queue empty, processed 371666, {'sym': 0, 'row': 331025, 'grad': 16075, 'value': 533, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 23s
+stage 2 lambda=1/1000: queue empty, processed 372622, {'sym': 0, 'row': 331478, 'grad': 16005, 'value': 628, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 31s
+PART 38/40 PASS
+== part 39
+stage 1 excluded 1783 cells; to stage 2: 730
+stage 2 lambda=0: queue empty, processed 327904, {'sym': 0, 'row': 296345, 'grad': 13166, 'value': 441, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 18s
+stage 2 lambda=1/1000: queue empty, processed 327578, {'sym': 0, 'row': 296440, 'grad': 12797, 'value': 552, 'inside': 0}, ended in {'B1': 0, 'B2': 0, 'B3': 0}, 23s
+PART 39/40 PASS
+== control, B2 hidden
+control failed as it should: cell too small
+== control, B3 hidden
+control failed as it should: cell too small

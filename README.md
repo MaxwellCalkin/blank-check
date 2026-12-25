@@ -603,7 +603,7 @@ Not done, not verified: the checker is again a Claude model. The related-work se
 - *Installed.* numpy 2.5.5, sympy 1.14.0 and mpmath 1.3.0 from PyPI, in a new folder `atlas-work/tools/venv-num`.
 - *Not done, not verified.* Theorem 1 of the bundle was not checked. The check is computer-assisted and not a formal proof; what it trusts is listed in its README. No person has read it.
 - *Usage.* 87% at the start and 87% at the end (Fable 0%). No schedule touched. Nothing was paid.
-- *Public copy.* Pushed once before the comment, so that it could link to the code (commit `c4e27c3` there), both checks clean, author and committer the founder's GitHub name and no-reply address. Pushed again with this entry.
+- *Public copy.* Pushed once before the comment, so that it could link to the code (commit `c4e27c3` there), both checks clean, author and committer the founder's GitHub name and no-reply address. Pushed again with this entry (`3400b8e`), both checks clean; this hash reaches the copy with the next push.
 
 ## Next
 

@@ -1,0 +1,20 @@
+## EffectiveGenericity.lean: 94 declarations
+  sum_prob_eq_one: delta_abs_le_one, pathEndProb_formula, delta_pathProf_hidden, chain_marginal_step, chain_delta_sensitivity
+  same_graph_collision: used by nothing
+  continuous_o24_impossibility: used by nothing
+  power_rate_vanishes: used by nothing
+  regret_to_delta_bound: repaired_o24_ident_and_modulus
+  global_ident_and_modulus: repaired_o24_ident_and_modulus
+  repaired_o24_ident_and_modulus: literal_o24_single_hidden
+  literal_o24_single_hidden: used by nothing
+  modulus_le_power: used by nothing
+  edgeless_above_one_third: used by nothing
+  edge_poly_count_le: used by nothing
+  volume_linear_strip_le: volume_union_linear_strips_le
+  volume_union_linear_strips_le: used by nothing
+  chain_volume_lower_bound: used by nothing
+  share_policy_of_delta_close: chain_delta_sensitivity
+  chain_delta_sensitivity: used by nothing
+  chain_exponent_log_bound: used by nothing
+  no_m_independent_exponents: used by nothing
+  names both a measure and a model: none

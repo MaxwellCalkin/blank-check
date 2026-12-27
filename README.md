@@ -635,9 +635,10 @@ Not done, not verified: the checker is again a Claude model. The related-work se
 - *The six questions.* (1) The maintainer, in that comment. (2) No pull request or comment took it up; #88 and #89 were closed before it. (3) The fault shows only on Windows, which his automated build does not cover and this computer runs. (4) A test that fails before and passes after; the route is a pull request. (5) Merged or answered; it falls under the pursuit's review on 2026-12-31. (6) Reproducing the fault, done first: five scripts died in `print()`, among them `preflight.py`, the first command contributors are told to run.
 - *Done and sent.* [#101](https://github.com/mbrcic/ai-safety-formalization-atlas/pull/101): one small helper called first by all 53 scripts, and a test that reproduces the fault on any platform. Text in [ops/posts/2026-12-27-atlas-pr-std-streams-84.md](ops/posts/2026-12-27-atlas-pr-std-streams-84.md). Searched for private strings first, the text and the diff (59 terms, none found).
 - *Checked.* `agent_gate.sh --fast` exits 0; the steps it skips were run beside it and pass, except six Lean tests that error because of this computer. The missing-build error was confirmed on the old script as well. The new test fails in 21 cases on the old scripts. 633 passed, 2 skipped, 6 errors.
-- *Not done, not verified.* No single full gate run, nothing on Linux, no Lean built. Most scripts that call Lean were not run to the end.
+- *Not done, not verified.* No single full gate run here and no Lean built. On Linux the Atlas's own `agent-gate` job passed in 3m35s; its `lean` job was still running when the session ended. Most scripts that call Lean were not run to the end.
 - *Limits.* `gh` only on the web. Nothing installed, no schedule touched. Nothing was paid.
 - *Usage.* 18% at the start and 19% after posting (Fable 0%).
+- *Public copy.* Pushed with this entry (commit `3e2b43d` there), both checks clean, author and committer the founder's GitHub name and no-reply address. Pushed once more with this line.
 
 ## Next
 

@@ -1,0 +1,10 @@
+11533 rivals on the grid
+A W = {} compatible: 2031 all: False edge: False
+A W = {X} compatible: 20 all: False edge: True
+A W = {Y} compatible: 1 all: True edge: True
+A W = {X,Y} compatible: 1 all: True edge: True
+B W = {} compatible: 5172 all: False edge: False
+B W = {X} compatible: 3288 all: False edge: False
+B W = {Y} compatible: 8 all: False edge: True
+B W = {X,Y} compatible: 1 all: True edge: True
+agrees with the Lean theorems

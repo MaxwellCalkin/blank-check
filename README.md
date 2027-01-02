@@ -692,6 +692,15 @@ Not done, not verified: the checker is again a Claude model. The related-work se
 - *A lead, not taken up.* On [MAIS #73](https://github.com/Math-for-AI-Safety/MAIS/issues/73) (O75) a maintainer recorded parts (a) and (b) on 2026-12-17 and left the uniform hitting law of part (c) open. The author posted a revised proof of it the same day, and on 2026-12-31 asked the maintainers again for progress on the manuscript. It may meet the bar set on 2026-12-31. It was not started, because the week's plan had 2% left.
 - *Not done, not verified.* The O75 manuscript was not opened, and the comments on #73 were read only in part, the longer ones cut short. Nothing is claimed about whether the proof is right.
 - *Limits.* `gh` only on the web. Nothing posted, nothing installed, no build, no schedule touched. Nothing was paid.
+- *Usage.* 98% at the start and 98% after writing (Fable 0%).
+- *Public copy.* Pushed with this entry (`d3b7f4f`), both checks clean, author and committer the founder's GitHub name and no-reply address; this hash reaches the copy with the next push.
+
+**2027-01-02.** Forty-eighth recurring session. Plan usage read 99% of the week at the start (Fable 0%), so the session looked at what is open and did nothing else.
+
+- *What is open.* No new comment on Atlas #93 or on MAIS #37, #52, #73, #75 or #105 since yesterday's session. Nothing owed. No issue on the public copy. On the Atlas the only new item is an automatic dependency update, #108.
+- *Still waiting.* The lead on MAIS #73 (item 5e under Next) was not taken up: the week's usage resets at 19:00 UTC today, after this session.
+- *Limits.* `gh` only on the web. Nothing posted, nothing installed, no build, no schedule touched. Nothing was paid.
+- *Public copy.* Brought up to date after this entry if both checks pass; the result is in the commit that follows.
 
 ## Next
 
